@@ -13,7 +13,8 @@ on:
 
 jobs:
   julia-ci:
-    uses: franckgaga/testitem-workflow/.github/workflows/juliaci.yml@patch-1
+    # Temporary local copy of the docs-install fix; see TestitemCI.yml.
+    uses: ./.github/workflows/TestitemCI.yml
     with:
       include-linux-x86: false
       include-windows-x86: false
